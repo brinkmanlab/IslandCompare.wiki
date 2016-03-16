@@ -22,3 +22,7 @@ retrieveJsonAndRender(url,referenceToMultiVisObject) which retrieves the require
 
 parseAndRenderBackbone(backboneFile,multiVis,genomeData,treeData,isFixedScale) also constructs the needed backbone object and renders it. genomeData and treeData are optional parameters, genomeData adds GIs and genes to the visualization and treeData constructs the tree. backboneFile is a url used to retrieve the mauve backbone output file. isFixedScale is optional and by default is set to true. It fixes the scales of the sequences.
 This function is no longer used in IslandCompare as it puts more work on the client. retrieveJsonAndRender puts this work on the server instead.
+
+The Backbone Object contains Sequence objects which contains a sequences length, name, genes (and their positions) and gis (and their positions)
+
+The Backbone Object also contains HomologousRegion objects which contain the start and end positions of homologous regions on 2 sequences. Which 2 sequences depends on the array backbone within Backbone. It is in the form this.backbone[firstSequenceIndex][secondSequenceIndex]=HomologousRegion List. There is a function in the backboneobject to help in creating and adding homologousRegions
