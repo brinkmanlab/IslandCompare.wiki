@@ -15,3 +15,7 @@ SEND_EMAIL should be set to True once this is configured
 
 ## mauvewrapper, parsnpwrapper, and sigihmmwrapper
 These files generally need to be told what their apps paths are, their executable, and their output files
+
+### Visualization
+The settings for the visualization ie sequence width can be found in alignervis.js
+The colours of the svg elements of the visualization can be found in the css file linearplot.css
