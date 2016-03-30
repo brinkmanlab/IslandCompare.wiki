@@ -1,0 +1,1 @@
+The input newick file should share the same Ids as those shown for a genome in manage.html
