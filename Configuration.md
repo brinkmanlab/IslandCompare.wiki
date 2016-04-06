@@ -14,7 +14,8 @@ For email to be sent on job completion this needs to be configured.
 SEND_EMAIL should be set to True once this is configured
 
 ## mauvewrapper, parsnpwrapper, and sigihmmwrapper
-These files generally need to be told what their apps paths are, their executable, and their output files
+<s>These files generally need to be told what their apps paths are, their executable, and their output files</s>
+Moved this to Djangos settings.py file
 
 ### Visualization
 The settings for the visualization ie sequence width can be found in alignervis.js
