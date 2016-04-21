@@ -1,1 +1,1 @@
-The input newick file should share the same Ids as those shown for a genome in manage.html
+The input newick file genomes should have the same name as the filenames submitted by the user.
