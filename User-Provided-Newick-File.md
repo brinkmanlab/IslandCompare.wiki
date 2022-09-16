@@ -1,1 +1,0 @@
-The input newick file genomes should have the same name as the filenames submitted by the user.
